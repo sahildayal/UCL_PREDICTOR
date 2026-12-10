@@ -1,10 +1,10 @@
 {
-  "saved_at": "2026-12-10T17:15:29+00:00",
+  "saved_at": "2026-12-10T23:38:29+00:00",
   "arms": {
     "dixon_coles:science": {
       "name": "dixon_coles",
       "regime": "science",
-      "bankroll": 10186.52,
+      "bankroll": 10695.77,
       "starting_bankroll": 10000.0,
       "hypothesis": "Club strength is league strength plus a shrunk club deviation; goals are Poisson with a low-score correction.",
       "bets": [
@@ -1542,10 +1542,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.11886448993814486,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -1564,10 +1564,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.02505253401026769,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -1586,10 +1586,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": -0.0016445736931557375,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -1608,10 +1608,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.05508764521499332,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 244.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -1630,10 +1630,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.026419234395138824,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -1652,10 +1652,10 @@
           "decimal_odds": 2.078409090909091,
           "edge": -0.0446201057714854,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -1718,10 +1718,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.04259900853019721,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -1729,7 +1729,7 @@
     "dixon_coles:edge_gated": {
       "name": "dixon_coles",
       "regime": "edge_gated",
-      "bankroll": 9332.35,
+      "bankroll": 10210.9,
       "starting_bankroll": 10000.0,
       "hypothesis": "Club strength is league strength plus a shrunk club deviation; goals are Poisson with a low-score correction.",
       "bets": [
@@ -2189,10 +2189,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.11886448993814486,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -2211,10 +2211,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.05508764521499332,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 435.39,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -2233,10 +2233,10 @@
           "decimal_odds": 2.889076576576576,
           "edge": 0.053730131089109345,
           "placed_at": "2026-12-09T15:25:14+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 443.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         }
       ]
@@ -2244,7 +2244,7 @@
     "elo_xleague:science": {
       "name": "elo_xleague",
       "regime": "science",
-      "bankroll": 9539.92,
+      "bankroll": 9805.01,
       "starting_bankroll": 10000.0,
       "hypothesis": "A single rating per club, updated match by match, is enough.",
       "bets": [
@@ -3782,10 +3782,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.06326669271403024,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -3804,10 +3804,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": -0.01121363901202227,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -3826,10 +3826,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.03052644625419898,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -3848,10 +3848,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.05173462759395081,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -3870,10 +3870,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.21008658889569576,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -3892,10 +3892,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.21094830238516016,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -3958,10 +3958,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": 0.05318995050424097,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -4627,10 +4627,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.06326669271403024,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -4649,10 +4649,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.03052644625419898,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -4671,10 +4671,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.05173462759395081,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -4693,10 +4693,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.21094830238516016,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -4715,10 +4715,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": 0.05318995050424097,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -4726,7 +4726,7 @@
     "hier_bayes:science": {
       "name": "hier_bayes",
       "regime": "science",
-      "bankroll": 10186.52,
+      "bankroll": 10695.77,
       "starting_bankroll": 10000.0,
       "hypothesis": "Club ratings are drawn from league-level distributions; integrating over rating uncertainty beats conditioning on its mode, especially for clubs with few observed matches.",
       "bets": [
@@ -6264,10 +6264,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.12993819418874358,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -6286,10 +6286,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.011101853464558276,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -6308,10 +6308,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.007971601532131223,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -6330,10 +6330,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.05396631282967779,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 244.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -6352,10 +6352,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.043713205920166476,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -6374,10 +6374,10 @@
           "decimal_odds": 2.078409090909091,
           "edge": -0.051068363424013774,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -6440,10 +6440,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.024183511887762965,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -6451,7 +6451,7 @@
     "hier_bayes:edge_gated": {
       "name": "hier_bayes",
       "regime": "edge_gated",
-      "bankroll": 9044.04,
+      "bankroll": 9780.79,
       "starting_bankroll": 10000.0,
       "hypothesis": "Club ratings are drawn from league-level distributions; integrating over rating uncertainty beats conditioning on its mode, especially for clubs with few observed matches.",
       "bets": [
@@ -6955,10 +6955,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.12993819418874358,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -6977,10 +6977,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.05396631282967779,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 430.33,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -7021,10 +7021,10 @@
           "decimal_odds": 2.889076576576576,
           "edge": 0.03752196947748049,
           "placed_at": "2026-12-09T15:25:14+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 306.42,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         }
       ]
@@ -7032,7 +7032,7 @@
     "gbm:science": {
       "name": "gbm",
       "regime": "science",
-      "bankroll": 10291.57,
+      "bankroll": 10535.73,
       "starting_bankroll": 10000.0,
       "hypothesis": "Tree ensembles on form, rest and fatigue features improve on a ratings-only backbone.",
       "bets": [
@@ -8570,10 +8570,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.1550308188711737,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -8592,10 +8592,10 @@
           "decimal_odds": 2.693333333333334,
           "edge": 0.03884648562396614,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -8614,10 +8614,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.038096213993612016,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -8636,10 +8636,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.03888057967496944,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 244.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -8658,10 +8658,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": 0.015160436820399581,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -8680,10 +8680,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.1437716698002241,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -8746,10 +8746,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.09570894426472154,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -8757,7 +8757,7 @@
     "gbm:edge_gated": {
       "name": "gbm",
       "regime": "edge_gated",
-      "bankroll": 7563.85,
+      "bankroll": 7825.59,
       "starting_bankroll": 10000.0,
       "hypothesis": "Tree ensembles on form, rest and fatigue features improve on a ratings-only backbone.",
       "bets": [
@@ -9613,10 +9613,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.1550308188711737,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -9635,10 +9635,10 @@
           "decimal_odds": 2.693333333333334,
           "edge": 0.03884648562396614,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -9657,10 +9657,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.038096213993612016,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -9679,10 +9679,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.03888057967496944,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 261.74,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -9701,10 +9701,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.1437716698002241,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -9734,7 +9734,7 @@
     "gnn:science": {
       "name": "gnn",
       "regime": "science",
-      "bankroll": 9761.51,
+      "bankroll": 10005.67,
       "starting_bankroll": 10000.0,
       "hypothesis": "Propagating club representations along the fixture graph captures cross-league strength better than a scalar rating.",
       "bets": [
@@ -11272,10 +11272,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.10434795140213787,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -11294,10 +11294,10 @@
           "decimal_odds": 2.693333333333334,
           "edge": 0.010908037081873934,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -11316,10 +11316,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.03667123033271841,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -11338,10 +11338,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.03169920778340446,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 244.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -11360,10 +11360,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.055154122553838,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -11382,10 +11382,10 @@
           "decimal_odds": 2.078409090909091,
           "edge": -0.02082733625632116,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -11448,10 +11448,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.07541254810141607,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -11459,7 +11459,7 @@
     "gnn:edge_gated": {
       "name": "gnn",
       "regime": "edge_gated",
-      "bankroll": 9609.94,
+      "bankroll": 9879.35,
       "starting_bankroll": 10000.0,
       "hypothesis": "Propagating club representations along the fixture graph captures cross-league strength better than a scalar rating.",
       "bets": [
@@ -12029,10 +12029,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.10434795140213787,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -12051,10 +12051,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.03667123033271841,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -12073,10 +12073,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.03169920778340446,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 269.41,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         }
       ]
@@ -12084,7 +12084,7 @@
     "sequence:science": {
       "name": "sequence",
       "regime": "science",
-      "bankroll": 9726.44,
+      "bankroll": 10303.25,
       "starting_bankroll": 10000.0,
       "hypothesis": "Recent-form trajectory carries signal beyond a static rating.",
       "bets": [
@@ -13622,10 +13622,10 @@
           "decimal_odds": 3.117224880382775,
           "edge": 0.1913076907913966,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 311.72,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -13644,10 +13644,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.13530611840773943,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -13666,10 +13666,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.10087420535026376,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -13688,10 +13688,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.047824634198336546,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -13710,10 +13710,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.12423649541471449,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -13732,10 +13732,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.19942728555631156,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -13798,10 +13798,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.09442501252584762,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -13809,7 +13809,7 @@
     "sequence:edge_gated": {
       "name": "sequence",
       "regime": "edge_gated",
-      "bankroll": 7488.94,
+      "bankroll": 10115.42,
       "starting_bankroll": 10000.0,
       "hypothesis": "Recent-form trajectory carries signal beyond a static rating.",
       "bets": [
@@ -14467,10 +14467,10 @@
           "decimal_odds": 3.117224880382775,
           "edge": 0.1913076907913966,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 1631.59,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -14489,10 +14489,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.13530611840773943,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 994.89,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -14511,10 +14511,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.10087420535026376,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -14533,10 +14533,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.047824634198336546,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -14555,10 +14555,10 @@
           "decimal_odds": 3.517307692307693,
           "edge": 0.19942728555631156,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -14610,7 +14610,7 @@
     "elo_xleague_v2:science": {
       "name": "elo_xleague_v2",
       "regime": "science",
-      "bankroll": 9720.44,
+      "bankroll": 9985.53,
       "starting_bankroll": 10000.0,
       "hypothesis": "A single club rating is enough once each league carries its own offset, learned only from cross-border matches.",
       "bets": [
@@ -15642,10 +15642,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.10623088473880099,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -15664,10 +15664,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.039259870699526966,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -15686,10 +15686,10 @@
           "decimal_odds": 2.443050193050193,
           "edge": 0.01908641518633758,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -15708,10 +15708,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.0699566324976752,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -15730,10 +15730,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": -0.08132549612212259,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -15752,10 +15752,10 @@
           "decimal_odds": 2.078409090909091,
           "edge": -0.06976643043273217,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -15818,10 +15818,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": 0.04078279998385953,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -15829,7 +15829,7 @@
     "elo_xleague_v2:edge_gated": {
       "name": "elo_xleague_v2",
       "regime": "edge_gated",
-      "bankroll": 6172.63,
+      "bankroll": 6428.81,
       "starting_bankroll": 10000.0,
       "hypothesis": "A single club rating is enough once each league carries its own offset, learned only from cross-border matches.",
       "bets": [
@@ -16223,10 +16223,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.10623088473880099,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -16245,10 +16245,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.039259870699526966,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 256.18,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -16267,10 +16267,10 @@
           "decimal_odds": 2.8662207357859533,
           "edge": 0.0699566324976752,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -16289,10 +16289,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": 0.04078279998385953,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         },
         {
@@ -16322,7 +16322,7 @@
     "sequence_v2:science": {
       "name": "sequence_v2",
       "regime": "science",
-      "bankroll": 9244.4,
+      "bankroll": 9753.65,
       "starting_bankroll": 10000.0,
       "hypothesis": "Recent performance against expectation corrects a cross-league rating backbone.",
       "bets": [
@@ -17332,10 +17332,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.05117347373603598,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -17354,10 +17354,10 @@
           "decimal_odds": 2.6509186351706036,
           "edge": 0.00452739340890268,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 265.09,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-1",
           "note": ""
         },
         {
@@ -17376,10 +17376,10 @@
           "decimal_odds": 2.974148061104583,
           "edge": 0.05050964549416426,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -17398,10 +17398,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.3195478293891816,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 244.16,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -17420,10 +17420,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": 0.14765681806228892,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -17442,10 +17442,10 @@
           "decimal_odds": 2.078409090909091,
           "edge": 0.02201670181452603,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         },
         {
@@ -17508,10 +17508,10 @@
           "decimal_odds": 2.0153271291596164,
           "edge": -0.012487172818991144,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "0-1",
           "note": ""
         }
       ]
@@ -17519,7 +17519,7 @@
     "sequence_v2:edge_gated": {
       "name": "sequence_v2",
       "regime": "edge_gated",
-      "bankroll": 8660.15,
+      "bankroll": 10660.04,
       "starting_bankroll": 10000.0,
       "hypothesis": "Recent performance against expectation corrects a cross-league rating backbone.",
       "bets": [
@@ -18023,10 +18023,10 @@
           "decimal_odds": 2.3247100802854592,
           "edge": 0.05117347373603598,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-4",
           "note": ""
         },
         {
@@ -18045,10 +18045,10 @@
           "decimal_odds": 2.974148061104583,
           "edge": 0.05050964549416426,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "2-2",
           "note": ""
         },
         {
@@ -18067,10 +18067,10 @@
           "decimal_odds": 2.4415954415954415,
           "edge": 0.3195478293891816,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
-          "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "status": "won",
+          "payout": 1999.89,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "4-0",
           "note": ""
         },
         {
@@ -18089,10 +18089,10 @@
           "decimal_odds": 1.5674533439837337,
           "edge": 0.14765681806228892,
           "placed_at": "2026-12-08T13:40:44+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-2",
           "note": ""
         },
         {
@@ -18133,10 +18133,10 @@
           "decimal_odds": 4.141666666666667,
           "edge": 0.2548724947896224,
           "placed_at": "2026-12-09T15:25:14+00:00",
-          "status": "open",
+          "status": "lost",
           "payout": 0.0,
-          "settled_at": null,
-          "result": null,
+          "settled_at": "2026-12-10T23:38:29+00:00",
+          "result": "1-1",
           "note": ""
         }
       ]
