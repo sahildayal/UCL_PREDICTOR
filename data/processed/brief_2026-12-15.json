@@ -1,0 +1,635 @@
+{
+  "generated_at": "2026-12-15T22:05:10+00:00",
+  "as_of": "2026-12-15",
+  "fixtures": [],
+  "arm_summary": [
+    {
+      "name": "dixon_coles",
+      "hypothesis": "Club strength is league strength plus a shrunk club deviation; goals are Poisson with a low-score correction.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "elo_xleague",
+      "hypothesis": "A single rating per club, updated match by match, is enough.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "elo_xleague_v2",
+      "hypothesis": "A single club rating is enough once each league carries its own offset, learned only from cross-border matches.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "hier_bayes",
+      "hypothesis": "Club ratings are drawn from league-level distributions; integrating over rating uncertainty beats conditioning on its mode, especially for clubs with few observed matches.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "gbm",
+      "hypothesis": "Tree ensembles on form, rest and fatigue features improve on a ratings-only backbone.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "gnn",
+      "hypothesis": "Propagating club representations along the fixture graph captures cross-league strength better than a scalar rating.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "sequence",
+      "hypothesis": "Recent-form trajectory carries signal beyond a static rating.",
+      "priced": 0,
+      "fixtures": 0
+    },
+    {
+      "name": "sequence_v2",
+      "hypothesis": "Recent performance against expectation corrects a cross-league rating backbone.",
+      "priced": 0,
+      "fixtures": 0
+    }
+  ],
+  "qualification": [
+    {
+      "club": "real madrid",
+      "top8": 1.0,
+      "playoff": 0.0,
+      "eliminated": 0.0,
+      "mean_points": 22.9621,
+      "mean_position": 1.07395,
+      "p10_points": 21.0,
+      "p90_points": 24.0,
+      "advance": 1.0
+    },
+    {
+      "club": "barcelona",
+      "top8": 0.99645,
+      "playoff": 0.00355,
+      "eliminated": 0.0,
+      "mean_points": 18.9152,
+      "mean_position": 2.819,
+      "p10_points": 16.0,
+      "p90_points": 21.0,
+      "advance": 1.0
+    },
+    {
+      "club": "psg",
+      "top8": 0.976,
+      "playoff": 0.024,
+      "eliminated": 0.0,
+      "mean_points": 18.01025,
+      "mean_position": 3.349,
+      "p10_points": 16.0,
+      "p90_points": 20.0,
+      "advance": 1.0
+    },
+    {
+      "club": "borussia dortmund",
+      "top8": 0.8647,
+      "playoff": 0.1353,
+      "eliminated": 0.0,
+      "mean_points": 16.59885,
+      "mean_position": 5.908,
+      "p10_points": 14.0,
+      "p90_points": 19.0,
+      "advance": 1.0
+    },
+    {
+      "club": "arsenal",
+      "top8": 0.8011,
+      "playoff": 0.1989,
+      "eliminated": 0.0,
+      "mean_points": 15.8761,
+      "mean_position": 6.2405,
+      "p10_points": 14.0,
+      "p90_points": 17.0,
+      "advance": 1.0
+    },
+    {
+      "club": "liverpool",
+      "top8": 0.7649,
+      "playoff": 0.2351,
+      "eliminated": 0.0,
+      "mean_points": 15.5735,
+      "mean_position": 7.0517,
+      "p10_points": 13.0,
+      "p90_points": 18.0,
+      "advance": 1.0
+    },
+    {
+      "club": "como",
+      "top8": 0.58635,
+      "playoff": 0.41365,
+      "eliminated": 0.0,
+      "mean_points": 14.8446,
+      "mean_position": 7.4253,
+      "p10_points": 13.0,
+      "p90_points": 17.0,
+      "advance": 1.0
+    },
+    {
+      "club": "manchester city",
+      "top8": 0.48665,
+      "playoff": 0.51295,
+      "eliminated": 0.0004,
+      "mean_points": 14.3284,
+      "mean_position": 9.34905,
+      "p10_points": 12.0,
+      "p90_points": 16.0,
+      "advance": 0.9996
+    },
+    {
+      "club": "inter",
+      "top8": 0.3065,
+      "playoff": 0.68425,
+      "eliminated": 0.00925,
+      "mean_points": 13.15665,
+      "mean_position": 12.18195,
+      "p10_points": 12.0,
+      "p90_points": 15.0,
+      "advance": 0.99075
+    },
+    {
+      "club": "real betis",
+      "top8": 0.30415,
+      "playoff": 0.69585,
+      "eliminated": 0.0,
+      "mean_points": 14.29045,
+      "mean_position": 10.659,
+      "p10_points": 13.0,
+      "p90_points": 16.0,
+      "advance": 1.0
+    },
+    {
+      "club": "aston villa",
+      "top8": 0.256,
+      "playoff": 0.74275,
+      "eliminated": 0.00125,
+      "mean_points": 13.25285,
+      "mean_position": 11.95195,
+      "p10_points": 11.0,
+      "p90_points": 16.0,
+      "advance": 0.99875
+    },
+    {
+      "club": "porto",
+      "top8": 0.22205,
+      "playoff": 0.7494,
+      "eliminated": 0.02855,
+      "mean_points": 13.0763,
+      "mean_position": 13.259,
+      "p10_points": 10.0,
+      "p90_points": 15.0,
+      "advance": 0.9714499999999999
+    },
+    {
+      "club": "sporting",
+      "top8": 0.0906,
+      "playoff": 0.90935,
+      "eliminated": 5e-05,
+      "mean_points": 12.4606,
+      "mean_position": 15.2566,
+      "p10_points": 11.0,
+      "p90_points": 14.0,
+      "advance": 0.99995
+    },
+    {
+      "club": "bayern munich",
+      "top8": 0.0899,
+      "playoff": 0.8342,
+      "eliminated": 0.0759,
+      "mean_points": 11.9894,
+      "mean_position": 15.3279,
+      "p10_points": 9.0,
+      "p90_points": 14.0,
+      "advance": 0.9241
+    },
+    {
+      "club": "villarreal",
+      "top8": 0.0746,
+      "playoff": 0.75665,
+      "eliminated": 0.16875,
+      "mean_points": 11.9819,
+      "mean_position": 17.55275,
+      "p10_points": 9.0,
+      "p90_points": 15.0,
+      "advance": 0.83125
+    },
+    {
+      "club": "club brugge",
+      "top8": 0.06465,
+      "playoff": 0.7756,
+      "eliminated": 0.15975,
+      "mean_points": 11.68935,
+      "mean_position": 17.85345,
+      "p10_points": 9.0,
+      "p90_points": 15.0,
+      "advance": 0.8402499999999999
+    },
+    {
+      "club": "galatasaray",
+      "top8": 0.0565,
+      "playoff": 0.9122,
+      "eliminated": 0.0313,
+      "mean_points": 12.34305,
+      "mean_position": 16.17455,
+      "p10_points": 10.0,
+      "p90_points": 14.0,
+      "advance": 0.9687
+    },
+    {
+      "club": "atletico madrid",
+      "top8": 0.0329,
+      "playoff": 0.87405,
+      "eliminated": 0.09305,
+      "mean_points": 11.9408,
+      "mean_position": 16.3392,
+      "p10_points": 9.0,
+      "p90_points": 14.0,
+      "advance": 0.90695
+    },
+    {
+      "club": "fenerbahce",
+      "top8": 0.0127,
+      "playoff": 0.5846,
+      "eliminated": 0.4027,
+      "mean_points": 10.70765,
+      "mean_position": 21.59305,
+      "p10_points": 9.0,
+      "p90_points": 13.0,
+      "advance": 0.5973
+    },
+    {
+      "club": "manchester united",
+      "top8": 0.01265,
+      "playoff": 0.65005,
+      "eliminated": 0.3373,
+      "mean_points": 10.49885,
+      "mean_position": 20.815,
+      "p10_points": 8.0,
+      "p90_points": 14.0,
+      "advance": 0.6627000000000001
+    },
+    {
+      "club": "napoli",
+      "top8": 0.00035,
+      "playoff": 0.91555,
+      "eliminated": 0.0841,
+      "mean_points": 11.81885,
+      "mean_position": 17.18845,
+      "p10_points": 10.0,
+      "p90_points": 13.0,
+      "advance": 0.9158999999999999
+    },
+    {
+      "club": "stuttgart",
+      "top8": 0.0001,
+      "playoff": 0.6116,
+      "eliminated": 0.3883,
+      "mean_points": 9.6598,
+      "mean_position": 22.86535,
+      "p10_points": 7.0,
+      "p90_points": 13.0,
+      "advance": 0.6117
+    },
+    {
+      "club": "shakhtar donetsk",
+      "top8": 0.0001,
+      "playoff": 0.26925,
+      "eliminated": 0.73065,
+      "mean_points": 8.2271,
+      "mean_position": 26.3814,
+      "p10_points": 7.0,
+      "p90_points": 10.0,
+      "advance": 0.26935
+    },
+    {
+      "club": "lille",
+      "top8": 5e-05,
+      "playoff": 0.8023,
+      "eliminated": 0.19765,
+      "mean_points": 10.6539,
+      "mean_position": 21.1356,
+      "p10_points": 9.0,
+      "p90_points": 13.0,
+      "advance": 0.80235
+    },
+    {
+      "club": "rb leipzig",
+      "top8": 5e-05,
+      "playoff": 0.7547,
+      "eliminated": 0.24525,
+      "mean_points": 10.72595,
+      "mean_position": 20.9284,
+      "p10_points": 8.0,
+      "p90_points": 13.0,
+      "advance": 0.75475
+    },
+    {
+      "club": "roma",
+      "top8": 0.0,
+      "playoff": 0.61215,
+      "eliminated": 0.38785,
+      "mean_points": 9.5852,
+      "mean_position": 22.57205,
+      "p10_points": 7.0,
+      "p90_points": 12.0,
+      "advance": 0.61215
+    },
+    {
+      "club": "bodo/glimt",
+      "top8": 0.0,
+      "playoff": 0.3788,
+      "eliminated": 0.6212,
+      "mean_points": 9.3446,
+      "mean_position": 25.4292,
+      "p10_points": 7.0,
+      "p90_points": 11.0,
+      "advance": 0.3788
+    },
+    {
+      "club": "viking",
+      "top8": 0.0,
+      "playoff": 0.3754,
+      "eliminated": 0.6246,
+      "mean_points": 8.7013,
+      "mean_position": 26.0847,
+      "p10_points": 7.0,
+      "p90_points": 11.0,
+      "advance": 0.3754
+    },
+    {
+      "club": "psv",
+      "top8": 0.0,
+      "playoff": 0.2992,
+      "eliminated": 0.7008,
+      "mean_points": 8.4445,
+      "mean_position": 26.374,
+      "p10_points": 6.0,
+      "p90_points": 11.0,
+      "advance": 0.2992
+    },
+    {
+      "club": "lask",
+      "top8": 0.0,
+      "playoff": 0.18055,
+      "eliminated": 0.81945,
+      "mean_points": 7.9413,
+      "mean_position": 27.77865,
+      "p10_points": 7.0,
+      "p90_points": 10.0,
+      "advance": 0.18055
+    },
+    {
+      "club": "lens",
+      "top8": 0.0,
+      "playoff": 0.0491,
+      "eliminated": 0.9509,
+      "mean_points": 7.3791,
+      "mean_position": 29.95705,
+      "p10_points": 6.0,
+      "p90_points": 9.0,
+      "advance": 0.0491
+    },
+    {
+      "club": "slavia prague",
+      "top8": 0.0,
+      "playoff": 0.03955,
+      "eliminated": 0.96045,
+      "mean_points": 5.79875,
+      "mean_position": 31.16775,
+      "p10_points": 4.0,
+      "p90_points": 8.0,
+      "advance": 0.03955
+    },
+    {
+      "club": "aek athens",
+      "top8": 0.0,
+      "playoff": 0.01405,
+      "eliminated": 0.98595,
+      "mean_points": 5.3038,
+      "mean_position": 32.5268,
+      "p10_points": 4.0,
+      "p90_points": 7.0,
+      "advance": 0.01405
+    },
+    {
+      "club": "feyenoord",
+      "top8": 0.0,
+      "playoff": 0.0054,
+      "eliminated": 0.9946,
+      "mean_points": 5.05935,
+      "mean_position": 32.6631,
+      "p10_points": 3.0,
+      "p90_points": 7.0,
+      "advance": 0.0054
+    },
+    {
+      "club": "sabah",
+      "top8": 0.0,
+      "playoff": 0.0,
+      "eliminated": 1.0,
+      "mean_points": 3.39865,
+      "mean_position": 34.78605,
+      "p10_points": 3.0,
+      "p90_points": 4.0,
+      "advance": 0.0
+    },
+    {
+      "club": "slovan bratislava",
+      "top8": 0.0,
+      "playoff": 0.0,
+      "eliminated": 1.0,
+      "mean_points": 0.46315,
+      "mean_position": 35.98055,
+      "p10_points": 0.0,
+      "p90_points": 1.0,
+      "advance": 0.0
+    }
+  ],
+  "ledger_summary": [
+    {
+      "arm": "dixon_coles",
+      "regime": "science",
+      "bankroll": 10695.77,
+      "profit": 695.77,
+      "roi": 0.0915,
+      "open": 0,
+      "won": 47,
+      "lost": 29,
+      "push": 0
+    },
+    {
+      "arm": "hier_bayes",
+      "regime": "science",
+      "bankroll": 10695.77,
+      "profit": 695.77,
+      "roi": 0.0915,
+      "open": 0,
+      "won": 47,
+      "lost": 29,
+      "push": 0
+    },
+    {
+      "arm": "sequence_v2",
+      "regime": "edge_gated",
+      "bankroll": 10660.04,
+      "profit": 660.04,
+      "roi": 0.0443,
+      "open": 0,
+      "won": 12,
+      "lost": 16,
+      "push": 0
+    },
+    {
+      "arm": "gbm",
+      "regime": "science",
+      "bankroll": 10535.73,
+      "profit": 535.73,
+      "roi": 0.0705,
+      "open": 0,
+      "won": 46,
+      "lost": 30,
+      "push": 0
+    },
+    {
+      "arm": "sequence",
+      "regime": "science",
+      "bankroll": 10303.25,
+      "profit": 303.25,
+      "roi": 0.0399,
+      "open": 0,
+      "won": 41,
+      "lost": 35,
+      "push": 0
+    },
+    {
+      "arm": "dixon_coles",
+      "regime": "edge_gated",
+      "bankroll": 10210.9,
+      "profit": 210.9,
+      "roi": 0.0156,
+      "open": 0,
+      "won": 13,
+      "lost": 10,
+      "push": 0
+    },
+    {
+      "arm": "sequence",
+      "regime": "edge_gated",
+      "bankroll": 10115.42,
+      "profit": 115.42,
+      "roi": 0.0072,
+      "open": 0,
+      "won": 13,
+      "lost": 23,
+      "push": 0
+    },
+    {
+      "arm": "gnn",
+      "regime": "science",
+      "bankroll": 10005.67,
+      "profit": 5.67,
+      "roi": 0.0007,
+      "open": 0,
+      "won": 44,
+      "lost": 32,
+      "push": 0
+    },
+    {
+      "arm": "elo_xleague_v2",
+      "regime": "science",
+      "bankroll": 9985.53,
+      "profit": -14.47,
+      "roi": -0.0027,
+      "open": 0,
+      "won": 31,
+      "lost": 23,
+      "push": 0
+    },
+    {
+      "arm": "gnn",
+      "regime": "edge_gated",
+      "bankroll": 9879.35,
+      "profit": -120.65,
+      "roi": -0.0083,
+      "open": 0,
+      "won": 14,
+      "lost": 14,
+      "push": 0
+    },
+    {
+      "arm": "elo_xleague",
+      "regime": "science",
+      "bankroll": 9805.01,
+      "profit": -194.99,
+      "roi": -0.0257,
+      "open": 0,
+      "won": 39,
+      "lost": 37,
+      "push": 0
+    },
+    {
+      "arm": "hier_bayes",
+      "regime": "edge_gated",
+      "bankroll": 9780.79,
+      "profit": -219.21,
+      "roi": -0.0206,
+      "open": 0,
+      "won": 14,
+      "lost": 12,
+      "push": 0
+    },
+    {
+      "arm": "sequence_v2",
+      "regime": "science",
+      "bankroll": 9753.65,
+      "profit": -246.35,
+      "roi": -0.0456,
+      "open": 0,
+      "won": 30,
+      "lost": 24,
+      "push": 0
+    },
+    {
+      "arm": "elo_xleague",
+      "regime": "edge_gated",
+      "bankroll": 7909.49,
+      "profit": -2090.51,
+      "roi": -0.1441,
+      "open": 0,
+      "won": 10,
+      "lost": 24,
+      "push": 0
+    },
+    {
+      "arm": "gbm",
+      "regime": "edge_gated",
+      "bankroll": 7825.59,
+      "profit": -2174.41,
+      "roi": -0.0904,
+      "open": 0,
+      "won": 24,
+      "lost": 20,
+      "push": 0
+    },
+    {
+      "arm": "elo_xleague_v2",
+      "regime": "edge_gated",
+      "bankroll": 6428.81,
+      "profit": -3571.19,
+      "roi": -0.5387,
+      "open": 0,
+      "won": 6,
+      "lost": 16,
+      "push": 0
+    }
+  ],
+  "market_available": false,
+  "notes": [
+    "No UCL fixtures within 3 days of 2026-12-15"
+  ]
+}
